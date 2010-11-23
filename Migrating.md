@@ -1,0 +1,3 @@
+On Mailserv, the mails are stored in Dovecot's mailbox format in the directory /var/mailserv/mail/_domain_/_user_ (i.e. john.doe@example.com will be stored in /var/mailserv/mail/example.com/john.doe). Depending on where you migrate from, you can follow the instructions at the [Dovecot Migration page](http://wiki.dovecot.org/Migration) for most migrations.
+
+If your specific mailserver is not supported, the easiest way to migrate is probably going to be to setup the old mailserver and the new Mailserver in parallel and get the users to configure both mailservers and then tell them to simply drag and drop all mails they want to keep on to the new mailserver. This will only work if the users configure the new Mailserver server to use imap.
