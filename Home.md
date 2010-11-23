@@ -1,1 +1,2 @@
-Welcome to the mailserv wiki!
+Welcome to the mailserv documentation.
+
