@@ -6,9 +6,7 @@ When upgrading Mailserv moving from on version of OpenBSD to the next, please fo
 
 After the packages has been updated, you probably want to ensure that you're running the latest version of the admin gui as well by updating Mailserv:
 
-```bash
     cd /var/mailserv
     git pull
-````
 
 
