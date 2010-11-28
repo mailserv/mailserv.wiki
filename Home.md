@@ -10,6 +10,10 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
 
+**Frequently asked questions**
+
+* [[ClamAV out of date|clamav]]
+
 **Advanced**
 
 * [[Updating RoundCube|RoundCube]]
