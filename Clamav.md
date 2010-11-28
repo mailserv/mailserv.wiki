@@ -12,7 +12,7 @@ This simply states that there's a new version of the engine. This is the one tha
 
 If you're absolutely determined to run the latest version at any given time, you have two options. Uninstall the pre-compiled OpenBSD one (`pkg_delete clamav`) and compile your own. Or, if you're familiar with the OpenBSD ports tree, it almost always works to compile the latest version as long as the current version is too old (it'll probably won't work to use a 4.8 ports tree on a 4.6 install). If you want to try, something like this may work.
 
-First time you try this:
+First time you try this should work:
 
 ```bash
   VER="OPENBSD_"`uname -r | sed 's/\./_/'`
