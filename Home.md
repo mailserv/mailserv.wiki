@@ -7,6 +7,7 @@ Documentation is a bit sparse at the moment, more will be added over time...
 **Installation**
 
 * [[Installation|Installation]]
+* [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
 
 **Advanced**
