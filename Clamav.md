@@ -14,18 +14,18 @@ If you're absolutely determined to run the latest version at any given time, you
 
 First time you try this:
 
-````bash
-VER="OPENBSD_"`uname -r | sed 's/\./_/'`
-cd /usr && cvs -d anoncvs@anoncvs.openbsd.org:/cvs get -r${VER} ports/security/clamav
-make update clean
-````
+```bash
+  VER="OPENBSD_"`uname -r | sed 's/\./_/'`
+  cd /usr && cvs -d anoncvs@anoncvs.openbsd.org:/cvs get -r${VER} ports/security/clamav
+  make update clean
+```
 
 subsequent times, you should be able to run run:
 
-````bash
-cd /usr/ports/security/clamav
-cvs -q up -PAd
-make update clean
-````
+```bash
+  cd /usr/ports/security/clamav
+  cvs -q up -PAd
+  make update clean
+```
 
 As you *may* have noticed, this article contains lots of loose words like *may* and *should*. This should be taken as a warning that you have to be fairly comfortable in unix cli's so that you can sort things out if things goes wrong.
