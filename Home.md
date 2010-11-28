@@ -9,6 +9,7 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Installation|Installation]]
 * [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
+* [[Upgrading from the AllardSoft Mailserver|AllardSoftUpgrade]]
 
 **Frequently asked questions**
 
