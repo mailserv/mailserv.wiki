@@ -4,7 +4,7 @@ The simple install is to
     export PKG_PATH=http://ftp.OpenBSD.org/pub/OpenBSD/`uname -r`/packages/`uname -m`/
     pkg_add git
     cd /var
-    git clone git@github.com:mailserv/mailserv.git
+    git clone git://github.com/mailserv/mailserv.git
     /var/mailserv/install/install.sh
 ```
 
