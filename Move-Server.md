@@ -3,7 +3,7 @@ From time to time, it may be needed to move to a new server. Either because the 
 ### Installation 
  
  
-Install the new server  like is described in [the installation instruction|[installation]. Newserver needs to install the same or newer version as oldserver. The hostname can be changed as required.
+Install the new server  like is described in [[the installation instruction|installation]]. Newserver needs to install the same or newer version as oldserver. The hostname can be changed as required.
 
 
 ### Configuration
