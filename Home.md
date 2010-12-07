@@ -13,6 +13,9 @@ Documentation is a bit sparse at the moment, more will be added over time...
 
 **General**
 
+* [[Relaying Outgoing Emails|Relaying-Outgoing-Emails]]
+* [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
+
 
 **Frequently asked questions**
 
