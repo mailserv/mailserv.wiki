@@ -1,4 +1,3 @@
-
 Some times it's required that the mailserver relays all outgoing email through another server. If authentication is not required, you only need to add a relayhost with the following command for the outgoing email relay to work:
 
         postconf -e relayhost=smtp-relay.example.com
@@ -35,4 +34,4 @@ Run the following on the command line:
   
            ls -l /etc/postfix/relay_passwd*
 
-to make sure that relay_passwd` and relay_passwd.db has the same timestamp and rerun the `postmap` command above if they don't match.
+to make sure that relay_passwd and relay_passwd.db has the same timestamp and rerun the `postmap` command above if they don't match.
