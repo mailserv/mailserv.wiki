@@ -3,7 +3,9 @@ Some times it's required that the mailserver relays all outgoing email through a
         postconf -e relayhost=smtp-relay.example.com
 
 But sometimes it's more complicated and the email relay server requires authentication. In the following example, Gmail is used as an example of an outgoing mailserver to relay messages. Gmail requires authentication.
-Authenticated relay configuration
+
+
+**Authenticated relay configuration**
 
 First, in /etc/postfix/main.cf, add the following
 
@@ -20,6 +22,7 @@ Create the relay_passwd file using the following commands:
          chmod 600 /etc/postfix/relay_passwd*
 
 and finally `postfix reload` for the changes to take effect.
+
 
 **Troubleshooting**
 
