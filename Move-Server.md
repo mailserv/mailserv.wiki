@@ -1,0 +1,37 @@
+From time to time, it may be needed to move to a new server. Either because the old hardware is to old, or something really bad happened to the old server. In this example, we're moving from *oldserver* to *newserver*.
+
+### Installation 
+ 
+ 
+Install the new server  like is described in [the installation instruction|[installation]. Newserver needs to install the same or newer version as oldserver. The hostname can be changed as required.
+
+
+### Configuration
+
+Almost all configuration is stored in the MySQL database (less some system configuration and manual tweaks that has to be set manually).
+
+**oldserver:**
+         /usr/local/bin/mysqldump --all-databases --force 2>/dev/null | gzip -9 > /var/tmp/mysql.sql.gz
+         scp /var/tmp/mysql.sql.gz newserver:/var/tmp
+         scp /etc/ssl/server.crt newserver:/etc/ssl/server.crt
+         scp /etc/ssl/private/server.key newserver:/etc/ssl/private/server.key
+
+**newserver:**
+         gzip -cd /var/tmp/mysql.sql.gz | mysql
+         rm /var/tmp/mysql.sql.gz
+         mailserver db:migrate
+
+This last step updates the database schema if newserver is running a later version than oldserver.
+
+
+### Mail data
+
+All the mail data is stored in the directory /var/mailserv and can be copied as is:
+
+**oldserver:**
+         gtar zcfp - /var/mailserver | ssh root@newserver 'gtar zxvfp - -C /'
+
+**newserver:**
+         mailserver fix_permissions
+
+All mails and all configuration has now been migrated to the new server and the old server can now be decommissioned.
