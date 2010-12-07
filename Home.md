@@ -13,8 +13,9 @@ Documentation is a bit sparse at the moment, more will be added over time...
 
 **General**
 
-* [[Relaying Outgoing Emails|Relaying-Outgoing-Emails]]
 * [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
+* [[Relaying Outgoing Emails|Relaying-Outgoing-Emails]]
+
 
 
 **Frequently asked questions**
@@ -23,5 +24,7 @@ Documentation is a bit sparse at the moment, more will be added over time...
 
 **Advanced**
 
+* [[Adding Discs|Adding-Disks]]
+* [[Move Server|Move-Server]]
 * [[Updating RoundCube|RoundCube]]
 
