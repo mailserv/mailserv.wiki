@@ -37,4 +37,4 @@ Run the following on the command line:
   
            ls -l /etc/postfix/relay_passwd*
 
-to make sure that relay_passwd and relay_passwd.db has the same timestamp and rerun the `postmap` command above if they don't match.
+to make sure that relay_passwd and relay_passwd.db has the same timestamp and rerun the postmap command above if they don't match.
