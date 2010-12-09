@@ -28,4 +28,4 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Move Server|Move-Server]]
 * [[Updating RoundCube|RoundCube]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
-
+* [[Increase Disk Size in VMware|Increase-Disk-Size-in-VMware]]
