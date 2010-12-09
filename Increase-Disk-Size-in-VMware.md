@@ -35,7 +35,7 @@ When the system has finished booting off the ISO, select `s` to get to the shell
 
 Your system disk is either wd0 or sd0 depending if you've chosen to emulate IDE or SCSI drives. For the downloadable VMware Appliances, your system disk is going to be sd0 but the screenshots is from a system that uses IDE and the system disk is therefore wd0, select the one that is applicable to you.
 
-We need to use the growfs utility, but that's not available on the ISO so we need to copy that off the file system
+We need to use the growfs utility, but that's not available on the ISO so we need to copy that off the file system.
 
             mount /dev/sd0a /mnt
             cp /mnt/sbin/growfs /tmp 
