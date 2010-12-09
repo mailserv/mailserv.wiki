@@ -1,4 +1,3 @@
-
 First - the Mailserv is primarily ... a mail server. It was never designed as a mail gateway and except for that it works and does a very good job of keeping spam at bay, nothing will be made in order to make this more in to a mail gateway than it already is, so all the limitations of using the Mailserv as a mail gateway is likely always going to be there. 
 
 
@@ -13,8 +12,8 @@ The first configuration that's needed is in the Mailrouting section in the mail 
 
 or
 
-           source: springfield.com
-           destination: smtp:10.1.2.3
+          source: springfield.com
+          destination: smtp:10.1.2.3
 
 where springfield.com is the incoming domain to accept, and internalmail.mydomain.com or 10.1.2.3 is the internal mail server. Repeat this for all domains you want to accept mail to.
 
