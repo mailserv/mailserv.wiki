@@ -27,4 +27,5 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Adding Discs|Adding-Disks]]
 * [[Move Server|Move-Server]]
 * [[Updating RoundCube|RoundCube]]
+* [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
 
