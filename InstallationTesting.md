@@ -136,9 +136,9 @@ In this test, the [[http://spamassassin.apache.org/gtube/|GTUBE]] test spam patt
 
 In Mailserv, mail are treated according to the spam level:
 
-  * Above the kill level (default to 20) - the message will get rejected.
-  * Above the spam trigger level (default to 5) but below the kill level (default to 20) - filter the mail into the Spam mailbox.
-  * Below the spam trigger level - not spam, deliver to the INBOX.
+* Above the kill level (default to 20) - the message will get rejected.
+* Above the spam trigger level (default to 5) but below the kill level (default to 20) - filter the mail into the Spam mailbox.
+* Below the spam trigger level - not spam, deliver to the INBOX.
 
     telnet 10.1.11.14 25
     Trying 10.1.11.14...
