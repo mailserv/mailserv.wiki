@@ -140,6 +140,8 @@ In Mailserv, mail are treated according to the spam level:
 * Above the spam trigger level (default to 5) but below the kill level (default to 20) - filter the mail into the Spam mailbox.
 * Below the spam trigger level - not spam, deliver to the INBOX.
 
+Please run the following test:
+
     telnet 10.1.11.14 25
     Trying 10.1.11.14...
     Connected to 10.1.11.14.
