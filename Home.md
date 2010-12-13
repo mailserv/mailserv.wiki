@@ -10,6 +10,7 @@
 
 **Configuration**
 
+* [[Generic Mail Client Configuration|MailClientConfig]]
 * [[Installing & Updating Certificates|Certificates]]
 
 **General**
