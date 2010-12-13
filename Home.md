@@ -1,8 +1,13 @@
 # Table of Contents
 
+<table>
+<tr>
+<td>
+
 **Installation**
 
 * [[Installation|Installation]]
+* [[Installation Testing|InstallationTesting]]
 * [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
 * [[Upgrading from the AllardSoft Mailserver|AllardSoftUpgrade]]
@@ -13,16 +18,13 @@
 * [[Generic Mail Client Configuration|MailClientConfig]]
 * [[Installing & Updating Certificates|Certificates]]
 
-**General**
-
-* [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
-* [[Relaying Outgoing Emails|Relaying-Outgoing-Emails]]
-
-
-
+</td>
+<td>
 **Frequently asked questions**
 
 * [[ClamAV out of date|clamav]]
+* [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
+* [[Relaying Outgoing Emails|Relaying-Outgoing-Emails]]
 
 **Advanced**
 
@@ -33,3 +35,6 @@
 * [[Move Server|Move-Server]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
 
+</td>
+</tr>
+</table>
