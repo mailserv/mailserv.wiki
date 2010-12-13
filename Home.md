@@ -28,6 +28,5 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Increase Disk Size in VMware|Increase-Disk-Size-in-VMware]]
 * [[Instalation without CDROM|Instalation-without-CDROM]]
 * [[Move Server|Move-Server]]
-* [[Updating RoundCube|RoundCube]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
 
