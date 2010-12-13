@@ -1,5 +1,4 @@
 
-
 General Network and Firewall setup 
 =========================
 
@@ -66,32 +65,31 @@ DNS is what determines where email should be delivered, specifically the MX reco
 
 Using tools like nslookup and dig, it is possible to view the DNS settings, online versions are available for instance at http://www.iptools.com/. And the following is an example output for the MX records for example.com.
 
-```Bash
-; <<>> DiG 9.3.4-P1.1 <<>> -t MX example.com
-;; global options: printcmd
-;; Got answer:
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 11962
-;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 2, ADDITIONAL: 2
 
-;; QUESTION SECTION:
-;example.com.	 IN	MX
-
-;; ANSWER SECTION:
-example.com.	 21451	IN	MX	1 mail.example.com.
-
-;; AUTHORITY SECTION:
-example.com.	 21451	IN	NS	ns1.example.com.
-example.com.	 21451	IN	NS	ns2.example.com.
-
-;; ADDITIONAL SECTION:
-ns1.example.com. 21451	IN	A	192.1.1.1
-ns2.example.com. 21451	IN	A	192.1.1.2
-
-;; Query time: 1 msec
-;; SERVER: 69.56.222.10#53(69.56.222.10)
-;; WHEN: Mon Jan 19 22:21:33 2009
-;; MSG SIZE rcvd: 150
-```
+    ;; <<>> DiG 9.3.4-P1.1 <<>> -t MX example.com
+    ;; global options: printcmd
+    ;; Got answer:
+    ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 11962
+    ;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 2, ADDITIONAL: 2
+    
+    ;; QUESTION SECTION:
+    ;example.com.	 IN	MX
+    
+    ;; ANSWER SECTION:
+    example.com.	 21451	IN	MX	1 mail.example.com.
+    
+    ;; AUTHORITY SECTION:
+    example.com.	 21451	IN	NS	ns1.example.com.
+    example.com.	 21451	IN	NS	ns2.example.com.
+    
+    ;; ADDITIONAL SECTION:
+    ns1.example.com. 21451	IN	A	192.1.1.1
+    ns2.example.com. 21451	IN	A	192.1.1.2
+    
+    ;; Query time: 1 msec
+    ;; SERVER: 69.56.222.10#53(69.56.222.10)
+    ;; WHEN: Mon Jan 19 22:21:33 2009
+    ;; MSG SIZE rcvd: 150
 
 Looking at this example we can see that email for example.com should be delivered to mail.example.com. This needs to match the configuration for each domain that the mailserver is supposed to receive mail for, and the DNS server needs to be configured first with the MX record, and then the A record for the mailserver (mail.example.com in the example above). Please refer to the documentation for the DNS server how to do this.
 
