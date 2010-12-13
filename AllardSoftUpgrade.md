@@ -13,6 +13,7 @@ To upgrade from the AllardSoft Mailserver, please follow the following steps:
   `rm -r /var/mailserver /usr/local/share/mailserver`.
 
 **Please note that this has only been tested when upgrading from the Mailserver version 4.7.x.**
+**Please also note that this is only supported from a licensed Mailserver installation.**
 
 What has changed
 ==============
