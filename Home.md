@@ -3,11 +3,14 @@
 **Installation**
 
 * [[Installation|Installation]]
-* [[Installing a public Certificate|Installing-a-public-Certificate]]
 * [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
 * [[Upgrading from the AllardSoft Mailserver|AllardSoftUpgrade]]
 * [[Network & Firewall Configuration|NetworkConfig]]
+
+**Configuration**
+
+* [[Installing & Updating Certificates|Certificates]]
 
 **General**
 
@@ -24,6 +27,7 @@
 
 * [[Adding Discs|Adding-Disks]]
 * [[Increase Disk Size in VMware|Increase-Disk-Size-in-VMware]]
+* [[Installing a public Certificate|Installing-a-public-Certificate]]
 * [[Installation without CDROM|Instalation-without-CDROM]]
 * [[Move Server|Move-Server]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
