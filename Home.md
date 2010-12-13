@@ -26,5 +26,5 @@
 **Advanced**
 
 * [[Move Server|Move-Server]]
-* [[Using Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
+* [[Using Mailserv as a Mail Gateway|MailGateway]]
 
