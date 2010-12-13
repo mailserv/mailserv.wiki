@@ -12,6 +12,10 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Upgrading from the AllardSoft Mailserver|AllardSoftUpgrade]]
 * [[Network & Firewall Configuration|NetworkConfig]]
 
+**Configuration**
+
+* [[Installing & Upgrading Certificates|Certificates]]
+
 **General**
 
 * [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
@@ -28,7 +32,6 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Adding Discs|Adding-Disks]]
 * [[Increase Disk Size in VMware|Increase-Disk-Size-in-VMware]]
 * [[Installation without CDROM|Instalation-without-CDROM]]
-* [[Installing a public Certificate|Installing-a-public-Certificate]]
 * [[Move Server|Move-Server]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
 
