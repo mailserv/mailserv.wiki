@@ -1,9 +1,5 @@
 # Table of Contents
 
-<table>
-<tr>
-<td>
-
 **Installation**
 
 * [[Installation|Installation]]
@@ -17,9 +13,6 @@
 
 * [[Generic Mail Client Configuration|MailClientConfig]]
 * [[Installing & Updating Certificates|Certificates]]
-
-</td>
-<td>
 
 **Frequently asked questions**
 
@@ -36,6 +29,3 @@
 * [[Move Server|Move-Server]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
 
-</td>
-</tr>
-</table>
