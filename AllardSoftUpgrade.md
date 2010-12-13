@@ -8,7 +8,7 @@ To upgrade from the AllardSoft Mailserver, please follow the following steps:
   * xbase48.tgz
 * reboot
 * login to the console as root and run the upgrade script: `ftp -o - http://mailserv.github.com/allardsoft_upgrade.sh | /bin/sh`
-* Verify that everything is working as expected
+* Verify that everything is working as expected, if it doesn't - please report on the [Mailserv mailing list](http://groups.google.com/group/mailserv/).
 * When you're comfortable that everything works, please remove the old mailserver components: 
   `rm -r /var/mailserver /usr/local/share/mailserver`.
 
