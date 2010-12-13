@@ -1,4 +1,3 @@
-
 General Network and Firewall setup 
 =========================
 
@@ -46,7 +45,7 @@ To configure the firewall, you need the following rules in the firewall
 		<th class="col0 rightalign">    email</th><td class="col1 centeralign">  10.0.2.11  </td><td class="col2 centeralign">  any / email server  </td><td class="col3 centeralign">  25      </td><td class="col4 leftalign">The appliance needs to send emails, either via an email server or directly  </td>
 	</tr>
 	<tr class="row12">
-		<th class="col0 rightalign">  updates</th><td class="col1 centeralign">  10.0.2.11  </td><td class="col2 centeralign">  any                 </td><td class="col3 centeralign">  80 &amp; 443  </td><td class="col4 leftalign">The appliance downloads updates over http and https  </td>
+		<th class="col0 rightalign">  updates</th><td class="col1 centeralign">  10.0.2.11  </td><td class="col2 centeralign">  any                 </td><td class="col3 centeralign">  80  </td><td class="col4 leftalign">The appliance downloads SpamAssassin and ClamAV updates over http  </td>
 	</tr>
 	<tr class="row13">
 		<th class="col0 rightalign">   admin </th><td class="col1 centeralign">  10.0.1.0/24  </td><td class="col2 centeralign">  10.0.2.11        </td><td class="col3 centeralign">  22        </td><td class="col4 leftalign">Use specific management ip&#039;s if you can for ssh access to the appliance  </td>
