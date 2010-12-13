@@ -8,7 +8,7 @@ The simple install is to
     /var/mailserv/install/install.sh
 ```
 
-The Mailserv installer honours any existing PKG_PATH you have set so please set in your login profile a closer mirror if you want. Mirrors can be found at: http://www.openbsd.org/ftp.html, so if you live in Germany, something like:
+The Mailserv installer honours any existing PKG_PATH you have set so please set in your login profile a closer mirror if you want. Mirrors can be found at: [http://www.openbsd.org/ftp.html](http://www.openbsd.org/ftp.html), so if you live in Germany, something like:
 
 ```bash
     export PKG_PATH=http://openbsd.informatik.uni-erlangen.de/pub/OpenBSD/`uname -r`/packages/`uname -m`/
