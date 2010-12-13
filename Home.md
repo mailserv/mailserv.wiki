@@ -18,9 +18,10 @@
 
 **Frequently asked questions**
 
-* [[ClamAV out of date|clamav]]
+* [[ClamAV is reported to be out of date?|clamav]]
+* [[How does Greylisting work in Mailserv?|Greylisting]]
 * [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
-* [[Relaying Outgoing Emails|Relaying-Outgoing-Emails]]
+* [[How do I Relay outgoing emails?|Relaying-Outgoing-Emails]]
 
 **Advanced**
 
