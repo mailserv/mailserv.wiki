@@ -28,6 +28,7 @@ Documentation is a bit sparse at the moment, more will be added over time...
 * [[Adding Discs|Adding-Disks]]
 * [[Increase Disk Size in VMware|Increase-Disk-Size-in-VMware]]
 * [[Installation without CDROM|Instalation-without-CDROM]]
+* [[Installing a public Certificate|Installing-a-public-Certificate]]
 * [[Move Server|Move-Server]]
 * [[Using the Mailserv as a Mail Gateway|Using-the-Mailserv-as-a-Mail-Gateway]]
 
