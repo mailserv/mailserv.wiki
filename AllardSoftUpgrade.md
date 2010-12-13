@@ -19,6 +19,6 @@ What has changed
 Although most things remain the same, not everything works the same in Mailserv. The following major things has changed:
 
 * **Greylisting:** The AllardSoft Mailserver used <a href="http://hcpnet.free.fr/milter-greylist/">milter-greylist</a> and Mailserv uses <a href="http://sqlgrey.sourceforge.net/">SQLgrey</a>. Milter-greylist had a more flexible configuration but proved unreliable in quite a few installations. SQLgrey seems more stable, but have fewer options.
-* **Backups:** The previous backup function utilised a custom built version of <a href="http://curl.haxx.se/">cURL</a> with the libssh2 package installed. This allowed backups to use either ftp or sftp with the same command. Mailserv uses the standard pre-built cURL with libssh2 compiled and will therefore not support sftp. The Backup function has been removed for now.
+* **Backups:** The previous backup function utilised a custom built version of <a href="http://curl.haxx.se/">cURL</a> with the libssh2 package installed. This allowed backups to use either ftp or sftp with the same command. Mailserv uses the standard pre-built cURL without libssh2 compiled and will therefore not support sftp. The Backup function has been removed for now.
 
 As a generalised comment, Mailserv uses only standard pre-built OpenBSD packages, with the exception of postfix that uses a port-flavor to enable both sasl and mysql. But no further tweaking of any ports or packages is performed.
