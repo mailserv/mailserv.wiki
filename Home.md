@@ -18,17 +18,19 @@
 
 **Frequently asked questions**
 
+* [[Antivirus / Antispam techniques|Antivirus-and-Antispam-techniques]]
 * [[ClamAV is reported to be out of date?|clamav]]
 * [[How does Greylisting work in Mailserv?|Greylisting]]
 * [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
 * [[How do I Relay outgoing emails?|Relaying-Outgoing-Emails]]
+
 
 **Advanced**
 
 * [[Move Server|Move-Server]]
 * [[Using Mailserv as a Mail Gateway|MailGateway]]
 
-**General**
 
-* [[Antivirus / Antispam techniques|Antivirus-and-Antispam-techniques]]
+
+
 
