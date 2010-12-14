@@ -30,5 +30,5 @@
 
 **General**
 
-* [[Antivirus / Antispam techniques|Antivirus-/-Antispam-techniques]]
+* [[Antivirus / Antispam techniques|Antivirus-and-Antispam-techniques]]
 
