@@ -1,4 +1,3 @@
-
 [[http://s3.amazonaws.com/entp-tender-production/assets/42c84fa2d5ca3e21ec9e75eb4c459cf0828dc92f/antispam_architecture_normal.png]]
 
 The following steps is taken inside the mailserver before any mail is accepted for delivery:
