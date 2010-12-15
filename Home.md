@@ -24,6 +24,7 @@
 * [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
 * [[How do I Relay outgoing emails?|Relaying-Outgoing-Emails]]
 * [[How do I manage Spam Learning?|Spam-Learning]]
+* [[How to call script on incoming mail?|How-to-call-script-on-incoming-mail]]
 
 
 **Advanced**
