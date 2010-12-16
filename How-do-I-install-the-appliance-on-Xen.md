@@ -1,4 +1,3 @@
-
 The only officially tested and support virtualisation platform is VMware. There has been reports on successful installations both on Xen and on Microsoft Hyper-V. Conversions from the VMware vmdk or ovf install may be troublesome though and you may have to use the ISO image. 
 
 The following is a reported successful deployment using Xen:
