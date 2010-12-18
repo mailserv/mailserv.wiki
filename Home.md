@@ -26,6 +26,7 @@
 * [[How do I manage Spam Learning?|Spam-Learning]]
 * [[How do I install the appliance on Xen?|How do I install the appliance on Xen]]
 * [[How to call script on incoming mail?|How-to-call-script-on-incoming-mail]]
+* [[Can the Mailserv authenticate users to Active Directory / LDAP?|LDAP-AD-Authentication]]
 
 **Advanced**
 
