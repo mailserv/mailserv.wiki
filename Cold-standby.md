@@ -5,8 +5,8 @@ The easiest way is start with install the same version of Mailserv  (as  your ma
 
 When you have successfully created new system and restored your data from your main server then is necessary  data periodically synchronize with main server. In this case is suitable a tool `rsync`. Unfortunately `rsync` is not installed in basic system so we add it from a repo. in **cold standby server** f.e.
 
-      #export PKG_PATH=http://ftp.openbsd.org/pub/OpenBSD/`uname -r`/packages/`uname -m`
-      #pkg_add rsync
+     #export PKG_PATH=http://ftp.openbsd.org/pub/OpenBSD/`uname -r`/packages/`uname -m`
+     #pkg_add rsync
 
 To be able synchronize data with `rsync` automatically it is good to enable password-less login in sshd config file. This method described bellow use RSA  authentication. Following steps allowing us to run `rsync` on **cold standby server** and sync data from main server to cold standby server without password.
 
