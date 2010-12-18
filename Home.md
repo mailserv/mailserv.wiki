@@ -21,7 +21,7 @@
 * [[Antivirus / Antispam techniques|Antivirus-and-Antispam-techniques]]
 * [[Can the Mailserv authenticate users to Active Directory / LDAP?|LDAP-AD-Authentication]]
 * [[ClamAV is reported to be out of date?|clamav]]
-* [[How can I copy the entire Mailserv production?(Cold start)|Cold-start]] 
+* [[How can I copy the entire Mailserv production?(Cold standby)|Cold-standby]] 
 * [[How does Greylisting work in Mailserv?|Greylisting]]
 * [[How do I fetch mail using POP3 from another server?|How-do-I-fetch-mail-using-POP3-from-another-server]]
 * [[How do I install the appliance on Xen?|How do I install the appliance on Xen]]
