@@ -1,3 +1,5 @@
+# Move Server
+
 From time to time, it may be needed to move to a new server. Either because the old hardware is to old, or something really bad happened to the old server. In this example, we're moving from *oldserver* to *newserver*.
 
 ### Installation 
