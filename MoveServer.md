@@ -32,7 +32,8 @@ This last step updates the database schema if newserver is running a later versi
 All the mail data is stored in the directory /var/mailserv and can be copied as is:
 
 **oldserver:**
-         gtar zcfp - /var/mailserver | ssh root@newserver 'gtar zxvfp - -C /'
+         cd /var/mailserver/mail
+         gtar zcfp - . | ssh root@newserver 'gtar zxvfp - -C /var/mailserv/mail'
 
 **newserver:**
          cd /var/mailserv/admin
