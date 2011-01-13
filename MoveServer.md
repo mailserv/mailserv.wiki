@@ -19,7 +19,8 @@ Almost all configuration is stored in the MySQL database (less some system confi
 **newserver:**
          gzip -cd /var/tmp/mysql.sql.gz | mysql
          rm /var/tmp/mysql.sql.gz
-         mailserver db:migrate
+         cd /var/mailserv/admin
+         rake db:migrate
 
 This last step updates the database schema if newserver is running a later version than oldserver.
 
@@ -32,6 +33,7 @@ All the mail data is stored in the directory /var/mailserv and can be copied as 
          gtar zcfp - /var/mailserver | ssh root@newserver 'gtar zxvfp - -C /'
 
 **newserver:**
-         mailserver fix_permissions
+         cd /var/mailserv/admin
+         rake mailserv:fix_permissions
 
 All mails and all configuration has now been migrated to the new server and the old server can now be decommissioned.
