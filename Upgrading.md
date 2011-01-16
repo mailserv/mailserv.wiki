@@ -7,8 +7,7 @@ to update the general web interface, database schema (sometimes needed when the 
 
     cd /var/mailserv
     git pull
-    cd /var/mailserv/admin
-    rake db:migrate
+    ./script/update
 
 Upgrading the RoundCube
 --------------------------------------
@@ -48,6 +47,5 @@ After the packages has been updated, you probably want to ensure that you're run
 
     cd /var/mailserv
     git pull
-    cd /var/mailserv/admin
-    rake db:migrate
+    ./script/update
 
