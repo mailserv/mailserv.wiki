@@ -1,4 +1,4 @@
-# How do I install the appliance on Xen
+# How do I install in Xen?
 
 The following is a reported successful deployment using Xen:
 
