@@ -4,7 +4,7 @@ Being an Open Source mail server, support from as many contributors as possible 
 
 ## Base OpenBSD functions, updating ports and packages
 
-The better OpenBSD becomes, the better Mailserv is going to get. Please Donate to the OpenBSD project here: http://www.openbsd.org/donations.html
+The better OpenBSD becomes, the better Mailserv is going to get. Please [[Donate to the OpenBSD project at http://www.openbsd.org/donations.html|http://www.openbsd.org/donations.html]].
 
 ## Webadmin interface
 
