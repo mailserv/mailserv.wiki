@@ -36,7 +36,6 @@ All the mail data is stored in the directory /var/mailserv and can be copied as 
          gtar zcfp - . | ssh root@newserver 'gtar zxvfp - -C /var/mailserv/mail'
 
 **newserver:**
-         cd /var/mailserv/admin
-         rake mailserv:fix_permissions
+         mailserv fix_permissions
 
 All mails and all configuration has now been migrated to the new server and the old server can now be decommissioned.
