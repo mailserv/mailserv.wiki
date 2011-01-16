@@ -2,6 +2,7 @@
 
 **Installation**
 
+* [[About Mailserv|about]]
 * [[Installation|Installation]]
 * [[Installation Testing|InstallationTesting]]
 * [[Upgrading to a new release|Upgrading]]
@@ -18,6 +19,7 @@
 
 **Frequently asked questions**
 
+* [[How can I participate/How can I get feature X added|development]]
 * [[Antivirus / Antispam techniques|Antivirus-and-Antispam-techniques]]
 * [[Can the Mailserv authenticate users to Active Directory / LDAP?|LDAP-AD-Authentication]]
 * [[ClamAV is reported to be out of date?|clamav]]
@@ -33,8 +35,5 @@
 
 * [[Move Server|MoveServer]]
 * [[Using Mailserv as a Mail Gateway|MailGateway]]
-
-
-
 
 
