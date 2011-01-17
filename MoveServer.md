@@ -12,6 +12,8 @@ Install the new server  like is described in [[the installation instruction|inst
 
 Almost all configuration is stored in the MySQL database (less some system configuration and manual tweaks that has to be set manually).
 
+** Please not that updating between releases might break with this method. You're much safer installing the same version on the new server and then upgrade.**
+
 **oldserver:**
          /usr/local/bin/mysqldump --all-databases --force 2>/dev/null | gzip -9 > /var/tmp/mysql.sql.gz
          scp /var/tmp/mysql.sql.gz newserver:/var/tmp
