@@ -4,7 +4,6 @@ To upgrade from the AllardSoft Mailserver, please follow the following steps:
 
 * Make sure that you select at least:
   * base48.tgz
-  * comp48.tgz
   * xbase48.tgz
 * reboot
 * login to the console as root and run the upgrade script: `ftp -o - http://mailserv.github.com/allardsoft_upgrade.sh | /bin/sh`
