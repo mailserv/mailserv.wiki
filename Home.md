@@ -12,6 +12,7 @@
 
 **Configuration**
 
+* [[Backup and Restore|Backup]]
 * [[Generic Mail Client Configuration|MailClientConfig]]
 * [[Setting up Outlook 2007 with imap|Outlook2007imap]]
 * [[Setting up Outlook 2003 with pop3|Outlook2003pop]]
