@@ -1,4 +1,10 @@
-To upgrade from the AllardSoft Mailserver, please follow the following steps:
+To upgrade from the AllardSoft Mailserver, there are two basic options. Either do an in-place upgrade, or do a clean Mailserv installation and move the data from the AllardSoft Mailserver to the new Mailserv server.
+
+# Option 1 – In-place upgrade
+
+In this option, we're upgrading your existing Mailserver to a Mailserv installation.
+
+Please follow the following steps:
 
 * Upgrade OpenBSD to version 4.8. This is easiest done by downloading the <a href="http://ftp.openbsd.org/pub/OpenBSD/4.8/i386/install48.iso">OpenBSD 4.8 install ISO</a>, boot from it and select (u)pgrade, and follow the prompts.
 
@@ -13,6 +19,17 @@ To upgrade from the AllardSoft Mailserver, please follow the following steps:
 
 **Please note that this has only been tested when upgrading from the Mailserver version 4.7.x.**
 **Please also note that this is only supported from a licensed Mailserver installation.**
+
+# Option 2 – Migrate to a new Mailserv server
+
+In this option, first begin by installing a fresh Mailserv based on OpenBSD 4.8. You then have to delete the 'mail' database by running:
+
+    mysqladmin drop mail
+
+This is because Mailserv has a slightly different database structure than the Mailserver has. Your old database will be migrated to the new format, but it needs to start from scratch.
+
+When you have done this, please follow the instructions on the [[Move Server|MoveServer]] page.
+
 
 What has changed
 ==============
