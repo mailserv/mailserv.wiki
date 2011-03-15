@@ -13,7 +13,7 @@ To be able synchronize data with `rsync` automatically it is good to enable pass
 On **cold standby server** generate an id_rsa key which public part (`id_rsa.pub`) copy to main server to file `/root/.ssh/authorized_keys`.
 
        #ssh-keygen -t rsa
-       #scp /root/.ssh/id_rsa.pub root@main.mailserver:/root/.ssh/authorized_keys
+       #scp /root/.ssh/id_rsa.pub root@main.mailserv:/root/.ssh/authorized_keys
 
 
 Following part show an example how to manage synchronization with bash scripts. This scripts are used syncing data and for switching between cold standby and live mode. Booth are placed on **cold standby server** in `/root` folder. 
@@ -36,7 +36,7 @@ First script `sync.main.mailserver.sh` use `rsync` and copy data additionally fr
                    echo "`date`: FOUND ACTIVE RSYNC PROCESS" >> $LOG
               else
                 echo "`date`: start syncing backups" >> $LOG
-                rsync -av $MAINSERVER_IP:/var/mailserver /var >> $LOG
+                rsync -av $MAINSERVER_IP:/var/mailserv /var >> $LOG
             fi 
        fi
    
@@ -92,7 +92,7 @@ Booth full scripts are in the attachment bellow.
        echo " * no restore running any more ... going live now"
 
        #restore last DB from backup
-       MYSQLPATH="/var/mailserver/backup"
+       MYSQLPATH="/var/mailserv/backup"
        MYSQLFILE=$(ls -t $MYSQLPATH | head -1)
        echo " * updating from load db backup: $MYSQLFILE "
        gzip -cd $MYSQLPATH/$MYSQLFILE | mysql
