@@ -22,6 +22,7 @@
 
 * [[How can I participate/How can I get feature X added|development]]
 * [[Antivirus / Antispam techniques|Antivirus-and-Antispam-techniques]]
+* [[What file extensions are being blocked, and how can I change them?|blocked_extensions]]
 * [[Can the Mailserv authenticate users to Active Directory / LDAP?|LDAP-AD-Authentication]]
 * [[ClamAV is reported to be out of date?|clamav]]
 * [[How can I copy the entire Mailserv production?(Cold standby)|Cold-standby]] 
