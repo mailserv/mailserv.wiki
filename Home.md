@@ -8,6 +8,7 @@
 * [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
 * [[Upgrading from the AllardSoft Mailserver|AllardSoftUpgrade]]
+* [[Upgrading from the AllardSoft server v4.7.6 to mailserv step by step guide|Upgrading-from-the-AllardSoft-server-v4.7.6-to-mailserv-step-by-step-guide]]
 * [[Network & Firewall Configuration|NetworkConfig]]
 
 **Configuration**
