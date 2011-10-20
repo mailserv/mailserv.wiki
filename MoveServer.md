@@ -31,8 +31,6 @@ This last step updates the database schema if newserver is running a later versi
 #### Alternative script
 This script can be run solely on the new server if you have set up an ssh key on the old server:
 
-    mysqladmin drop --force mail
-    mysqladmin create mail
     ssh root@oldserver "/usr/local/bin/mysqldump --all-databases --force 2>/dev/null | gzip -c -9" | gzip -cd | mysql
     cd /var/mailserv/admin
     rake db:migrate
