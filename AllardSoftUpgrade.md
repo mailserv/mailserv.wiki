@@ -24,7 +24,7 @@ Please follow the following steps:
 
 In this option, first begin by installing a fresh Mailserv based on OpenBSD 4.8. You then have to delete the 'mail' database by running:
 
-    mysqladmin drop mail
+    mysqladmin drop -f mail
     mysqladmin create mail
 
 This is because Mailserv has a slightly different database structure than the Mailserver has. Your old database will be migrated to the new format, but it needs to start from scratch.
