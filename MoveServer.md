@@ -28,6 +28,19 @@ Almost all configuration is stored in the MySQL database (less some system confi
 
 This last step updates the database schema if newserver is running a later version than oldserver.
 
+#### Alternative script
+This script can be run solely on the new server if you have set up an ssh key on the old server:
+
+    mysqladmin drop --force mail
+    mysqladmin create mail
+    ssh root@oldserver "/usr/local/bin/mysqldump --all-databases --force 2>/dev/null | gzip -c -9" | gzip -cd | mysql
+    cd /var/mailserv/admin
+    rake db:migrate
+    scp oldserver:/etc/ssl/server.crt /etc/ssl/server.crt
+    scp oldserver:/etc/ssl/private/server.key /etc/ssl/private/server.key
+
+As well as being a bit more convenient it should be a bit faster as it never has to write the compressed DB data to disk.
+
 ### Mail data
 
 All the mail data is stored in the directory /var/mailserv and can be copied as is:
