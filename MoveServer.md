@@ -10,7 +10,7 @@ Install the new server  like is described in [[the installation instruction|inst
 
 Almost all configuration is stored in the MySQL database (less some system configuration and manual tweaks that has to be set manually).
 
-** Please not that updating between releases might break with this method. You're much safer installing the same version on the new server and then upgrade.**
+**Please note that updating between releases might break with this method. You're much safer installing the same version on the new server and then upgrade.**
 
 **oldserver:**
 
