@@ -3,6 +3,7 @@
 **Installation**
 
 * [[About Mailserv|about]]
+* [[Mailserv versions|Mailserv-versions]]
 * [[Installation|Installation]]
 * [[Installation Testing|InstallationTesting]]
 * [[Upgrading to a new release|Upgrading]]
