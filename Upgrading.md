@@ -49,3 +49,4 @@ After the packages has been updated, you probably want to ensure that you're run
     git pull
     ./script/update
 
+For upgrading from commercial Mailserver v4.7.6 please read this [link](https://github.com/mailserv/mailserv/wiki/Upgrading-from-the-AllardSoft-server-v4.7.6-to-mailserv-step-by-step-guide).
