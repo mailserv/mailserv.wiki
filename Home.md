@@ -5,6 +5,7 @@
 * [[About Mailserv|about]]
 * [[Mailserv versions|Mailserv-versions]]
 * [[Installation|Installation]]
+* [[Install script details|Install-script-details]]
 * [[Installation Testing|InstallationTesting]]
 * [[Upgrading to a new release|Upgrading]]
 * [[Migrating to mailserv from other mail servers|Migrating]] 
