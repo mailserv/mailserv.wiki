@@ -21,7 +21,7 @@ f.e. if you have OBSD5.0 then you have to switch to the branch named 5.0
 
 `#cd /var/mailserv`
 
-`#git checkout -b origin/5.0`
+`#git checkout -b 5.0 origin/5.0`
 
 to list all branches use 
 
