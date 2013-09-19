@@ -40,5 +40,5 @@
 
 * [[Move Server|MoveServer]]
 * [[Using Mailserv as a Mail Gateway|MailGateway]]
-
+* [[How to increase disk size in VmWare|Increase-Disk-Size-in-VMware]]
 
