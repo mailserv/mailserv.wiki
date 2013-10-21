@@ -5,9 +5,9 @@ This page describe step by step upgrade from last Allardsoft Mailserver v4.7.6 t
 
 At first begin by installing a fresh Mailserv based on OpenBSD 4.8. The installation is detailed described [[here|https://github.com/mailserv/mailserv/wiki/Installation]]. Use different hostname than your Mailserver has. f.e Mailserv48.
 
-## 2 Deleting Mailserver database
+## 2 Deleting Mailserv database
 
-Delete the 'mail' database on installed server by running:
+Delete the 'mail' database on newly installed server by running:
 
 `mysqladmin drop mail`
 
