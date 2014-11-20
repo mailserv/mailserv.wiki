@@ -12,7 +12,7 @@ Latest Stable branches:
 
 Development branches: 
 * devel-5.5 
-* devel  (development branch currently for latest OBSD5.6 )
+* devel  (development branch currently for latest OBSD5.6)
 
 Old branches:
 * 5.3   (Mailserv53 OBSD5.3)
