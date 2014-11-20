@@ -3,8 +3,7 @@ The names of branches are same as the versions of OBSD.
 
 **Supported versions**
 
-Mailserv supports following versions of OBSD: **5.4**, **5.3** and **4.8** (for upgrade from v4.7.6 only),
-During Mailserv installation the suitable branch is selected automatically by the [install](https://github.com/mailserv/mailserv/wiki/Install-script-details) script.
+Mailserv supports following versions of OBSD: **5.4**. During Mailserv installation the suitable branch is selected automatically by the [install](https://github.com/mailserv/mailserv/wiki/Install-script-details) script.
 
 Currently are available following Mailserv git branches:
 
