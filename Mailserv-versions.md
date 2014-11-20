@@ -10,13 +10,13 @@ Currently are available following Mailserv git branches:
 
 Latest Stable branches:
 * 5.4   (Mailserv54 OBSD5.4) 
-* 5.3   (Mailserv53 OBSD5.3)
 
 Development branches: 
-* devel-5.4 
-* devel  (experimental branch for testing upcoming OBSD-x.x-beta's)
+* devel-5.5 
+* devel  (development branch currently for latest OBSD5.6 )
 
 Old branches:
+* 5.3   (Mailserv53 OBSD5.3)
 * 5.2   (Mailserv52 OBSD5.2)
 * 5.1   (Mailserv51 OBSD5.1)
 * 5.0   (Mailserv50 OBSD5.0)
