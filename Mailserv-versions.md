@@ -15,6 +15,7 @@ Development branches:
 * devel  (development branch currently for latest OBSD5.6)
 
 Old branches:
+* 5.4   (Mailserv53 OBSD5.4)
 * 5.3   (Mailserv53 OBSD5.3)
 * 5.2   (Mailserv52 OBSD5.2)
 * 5.1   (Mailserv51 OBSD5.1)
