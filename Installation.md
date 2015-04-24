@@ -22,6 +22,7 @@ Mailserv requires OpenBSD, and has been tested on i386 only. There's no real dep
 
 * baseXX.tgz (the base operating system)
 * etcXX.tgz (all the configuration files)
+* xetcXX.tgz (because of fonts configuration for rrdtool is there)
 * xbaseXX.tgz (has quite a few library dependecies to install some graphics libraries needed for rrdtool)
 
 XX in the above refers to the OpenBSD release (48 for OpenBSD 4.8, and so on).
