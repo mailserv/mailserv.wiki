@@ -7,7 +7,7 @@ Mailserv aims to be a simple and stable mail server with a base on OpenBSD opera
 
 A couple of pointers to why certain things was chosen:
 
-* **nginx webserver:** OpenBSD comes with Apache 1.3 which doesn't support gzip compression over ssl. This quite substantially improve performance.
+* **nginx webserver:** This quite substantially improve performance.
 * **postfix:** OpenBSD comes with sendmail, but postfix is much, much nicer and easier to configure and maintain.
 * **dovecot:** In OpenBSD ports there's dovecot, cyrus and imap-uw. Dovecot is the one that seems best from a development point of view and behaves most like other unix services (you can kill -HUP it for instance).
 * **ruby on rails:** Ruby on Rails is used for the webadmin interface. There's many options, a lot of people like PHP, mostly based on what they already know. Rails is a very good web application framework with great builtin support for many things like unit testing that is not as tightly integrated into PHP.
