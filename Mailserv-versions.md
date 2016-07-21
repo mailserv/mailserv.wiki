@@ -28,11 +28,11 @@ Old branches (not maintained):
 **Editing Note**
 
 In case you need to check or edit the code you have to switch to the suitable branch of your Mailserv.
-f.e. if you have OBSD5.6 then you have to switch to the branch named 5.6
+f.e. if you have OBSD5.8 then you have to switch to the branch named 5.8
 
 `#cd /var/mailserv`
 
-`#git checkout -b 5.6 origin/5.6`
+`#git checkout -b 5.8 origin/5.8`
 
 to list all branches use 
 
